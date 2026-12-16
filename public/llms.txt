@@ -1,0 +1,28 @@
+# PROFILE SUMMARY: ADELAID WAKASKA
+Adelaid Wakaska is an expert Software Developer, System Architect, and UI/UX Designer based in Tanzania with 5+ years of experience. He specializes in full-stack development, including Flutter (mobile/web/desktop), React, and Firebase/Supabase, building everything from static websites to complex, high-duty enterprise ecosystems.
+
+# CONTACT & PROFESSIONAL LINKS
+- Email: wakaskaadelaid@gmail.com
+- Phone/WhatsApp: +255 688 898 008
+- Location: Arusha, Tanzania
+- Official Website: https://adelaidwakaska.com
+
+# CORE TECHNICAL SKILLS & STACK
+- Frontend/Mobile: Flutter, React, Tailwind CSS, Custom JS.
+- Backend/Database: Firebase (Auth, Real-time DB, Push Notifications), Supabase, Cloud solutions.
+- Specializations: System Architecture, UI/UX Engineering, API Integration, Payment Gateways (M-Pesa, Stripe), Technical SEO.
+
+# VERIFIED PROFESSIONAL CERTIFICATIONS
+- HubSpot SEO Certified (Valid to 2027)
+- HubSpot Social Media & Digital Marketing II
+- NTEEP 5.0 Entrepreneurship Graduate
+
+# SERVICE & PRICING PACKAGES (Tanzanian Shillings/USD)
+- Web Packages: Charcoal (Basic) to Gold (CMS/Admin) tiers.
+- Mobile (Flutter): Silver (Android) to Platinum (Android/iOS/Web, Multi-currency, Enterprise) tiers.
+- Custom Web App: Cheetah (Entry-level) to Elephant (Global Enterprise) packages.
+- Specialized Local Tiers: Regional/National-level platforms (Lumumba to Gaddafi packages).
+- Design Services: Product blueprints, Figma UI/UX prototyping.
+
+# PORTFOLIO & SCOPE
+Key projects include GetShare, GetSoft, GetShell, Cat, Mark, and Fin. While serving Tanzania and East Africa, Adelaid develops scalable solutions for international clients.
